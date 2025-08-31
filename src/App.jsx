@@ -7,7 +7,7 @@ const App = () => {
   const [squares, setSquare] = useState(Array(9).fill(null));
 
   const handleBtn = (i) => {
-    if (squares[i] || calculateWinner(squares)) { // block move if already filled or game over
+    if (squares[i]) { 
       return;
     }
     const nextSquare = squares.slice();
